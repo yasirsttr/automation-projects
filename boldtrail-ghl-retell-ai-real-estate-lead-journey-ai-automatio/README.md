@@ -95,7 +95,30 @@ The system connects lead intake, CRM processing, communication automation, appoi
 
 https://www.loom.com/share/8489d13b83944dfbbb12a51107e8bda6
 
+
 ![End-to-End Lead Journey](./boldtrail-project-flow.png)
+
+
+![BoldTrail Campaigns](./campaigns-boldtrail.png)
+
+
+![BoldTrail Template](./template-boldtrail.png)
+
+
+![GoHighLevel Workflows](./ghl-workflows.png)
+
+
+![Retell AI Agent Configurations](./retell-agents.png)
+
+
+![Retell AI to GoHighLevel Integration](./retell-to-ghl.png)
+
+
+![GoHighLevel to BoldTrail Integration](./ghl-to-boldtrail.png)
+
+
+![Call Log Synchronization Results](./call-log-sync-results.png)
+
 
 **Recommended Supporting Assets:**
 

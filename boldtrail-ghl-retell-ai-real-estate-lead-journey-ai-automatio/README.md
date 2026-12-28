@@ -95,7 +95,7 @@ The system connects lead intake, CRM processing, communication automation, appoi
 
 https://www.loom.com/share/8489d13b83944dfbbb12a51107e8bda6
 
-![End-to-End Lead Journey](Boldtrail-Project-Flow.png)
+![End-to-End Lead Journey](./boldtrail-project-flow.png)
 
 **Recommended Supporting Assets:**
 

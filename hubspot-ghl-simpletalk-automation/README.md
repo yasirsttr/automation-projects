@@ -64,9 +64,6 @@ https://www.loom.com/share/aeac77a442c3499e8dd8e07d6d7bd191
 ![GHL to Hubspot Automation Workflow](./ghl-to-hubspot-automation.png)
 
 
-### Supporting Screenshots
-
-Project screenshots and workflow evidence will be added here.
 
 ## Project Value
 

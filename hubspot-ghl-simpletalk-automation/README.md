@@ -48,13 +48,18 @@ https://www.loom.com/share/aeac77a442c3499e8dd8e07d6d7bd191
 
 ![CRM Integration Architecture](./crm-integration-architecture.png)
 
+
 ![HubSpot Workflow](./hubspot-workflow.png)
+
 
 ![HubSpot Workflow 2](./hubspot-workflow-2.png)
 
+
 ![Hubspot to GHL Automation Workflow](./hubspot-to-ghl-automation-workflow.png)
 
+
 ![SImpleTalk Agents Dashboard](./simpletalk-agents-dashboard.png)
+
 
 ![GHL to Hubspot Automation Workflow](./ghl-to-hubspot-automation.png)
 
